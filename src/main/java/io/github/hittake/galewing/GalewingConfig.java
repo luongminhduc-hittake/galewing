@@ -1,9 +1,7 @@
 package io.github.hittake.galewing;
 
-import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
-import java.util.Set;
 import java.util.logging.Logger;
 import org.bukkit.configuration.ConfigurationSection;
 
@@ -163,6 +161,10 @@ public record GalewingConfig(
             return s;
         }
 
+        /**
+         * A list of strings. Duplicates are kept: the launch sound list plays its entries in order and
+         * repeats the table sound three times, so de-duplicating would silently change the audio.
+         */
         List<String> textList(String path, List<String> def) {
             if (absent(path)) {
                 return def;
@@ -172,7 +174,7 @@ public record GalewingConfig(
                 warn(path, value, def, "expected a list");
                 return def;
             }
-            Set<String> out = new LinkedHashSet<>();
+            List<String> out = new java.util.ArrayList<>();
             for (Object item : list) {
                 if (item instanceof String s && !s.isBlank()) {
                     out.add(s.toUpperCase(Locale.ROOT));

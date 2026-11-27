@@ -166,6 +166,35 @@ class GalewingConfigTest {
     }
 
     @Test
+    void duplicateLaunchSoundsAreKept() throws Exception {
+        // The shipped list plays the table sound three times; de-duplicating it would silently
+        // change the launch audio.
+        GalewingConfig cfg = read("""
+                effects:
+                  launch-sounds:
+                    - BLOCK_BEACON_DEACTIVATE
+                    - BLOCK_ENCHANTMENT_TABLE_USE
+                    - BLOCK_ENCHANTMENT_TABLE_USE
+                    - BLOCK_ENCHANTMENT_TABLE_USE
+                """);
+        assertEquals(4, cfg.effects().launchSounds().size());
+        assertEquals(List.of("BLOCK_BEACON_DEACTIVATE", "BLOCK_ENCHANTMENT_TABLE_USE",
+                "BLOCK_ENCHANTMENT_TABLE_USE", "BLOCK_ENCHANTMENT_TABLE_USE"),
+                cfg.effects().launchSounds());
+    }
+
+    @Test
+    void bundledLaunchSoundsKeepAllThreeRepeats() throws Exception {
+        YamlConfiguration c = new YamlConfiguration();
+        try (var in = getClass().getClassLoader().getResourceAsStream("config.yml")) {
+            c.load(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8));
+        }
+        GalewingConfig cfg = GalewingConfig.read(c, log);
+        assertEquals(5, cfg.effects().launchSounds().size(),
+                "deactivate, shoot, and the table sound three times");
+    }
+
+    @Test
     void brokenYamlThrowsInsteadOfBeingSwallowed() {
         YamlConfiguration c = new YamlConfiguration();
         assertThrows(InvalidConfigurationException.class, () -> c.loadFromString("trail: ["));
