@@ -4,10 +4,9 @@
 
 A sword enchantment that leaves your hand and hunts.
 
-<!-- TODO: record a demo and drop it here as docs/demo.gif, then uncomment. Keep the same path in
-     README.vi.md so the two files stay parallel.
-![Galewing demo](docs/demo.gif)
--->
+![Galewing in action — the enchanted blade leaves the player's hand and hunts down mobs](docs/demo.gif)
+
+[Watch the full 1080p clip](https://github.com/luongminhduc-hittake/galewing/releases/download/v1.0.0/galewing-demo-1080p.mp4)
 
 Galewing turns a normal swing into a summon. The sword lifts out of your hand, flies at the nearest
 enemy on its own, weaves around walls, and cuts. It comes back when the hunt is over.

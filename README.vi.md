@@ -4,10 +4,9 @@
 
 Phù phép kiếm rời khỏi tay bạn và đi săn.
 
-<!-- TODO: quay demo rồi đặt vào đây thành docs/demo.gif, sau đó bỏ comment. Giữ nguyên đường dẫn
-     trong README.md để hai file song song nhau.
-![Galewing demo](docs/demo.gif)
--->
+![Galewing đang hoạt động — thanh kiếm rời tay người chơi và lao đi chém quái](docs/demo.gif)
+
+[Xem bản đầy đủ 1080p](https://github.com/luongminhduc-hittake/galewing/releases/download/v1.0.0/galewing-demo-1080p.mp4)
 
 Galewing biến một cú vung kiếm bình thường thành một lần triệu hồi. Thanh kiếm nhấc khỏi tay bạn,
 tự bay tới kẻ địch gần nhất, né vật cản, và chém. Xong việc thì kiếm về tay.
