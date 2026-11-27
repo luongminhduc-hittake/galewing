@@ -1,0 +1,11 @@
+[versions]
+paper = "26.3.build.+"
+junit = "5.11.3"
+junit-platform = "1.11.3"
+gson = "2.14.0"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+junit-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junit-platform" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }

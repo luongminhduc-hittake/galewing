@@ -1,0 +1,65 @@
+# Galewing configuration.
+#
+# Every value is validated on load. A value outside its allowed range is clamped to the nearest
+# valid one and a warning names the key, the value read and the value used. A syntax error is the
+# only case that rejects the file: the running configuration then stays in force and /galewing
+# reload reports the error.
+
+# Language for every chat message. Bundled: en, vi. Unknown values fall back to en.
+language: en
+
+enchant:
+  # Name shown in the enchanting table, on the item and in every message.
+  display-name: Galewing
+
+combat:
+  # Ticks the blade hovers beside you before the first launch (20 ticks = 1s).
+  windup-ticks: 30
+  # Ticks the swarm exists, counted from the hover. 20..24000.
+  lifetime-ticks: 600
+  # Minimum ticks between two blade hits; the hit rhythm, not an activation cooldown.
+  strike-cooldown-ticks: 5
+  # Multiplier applied once, when the swarm starts. 1.0 = the sword's own damage.
+  damage-scale: 0.5
+  # Vanilla player attack damage. The sword's own modifier is added on top.
+  player-base-attack-damage: 1.0
+
+targeting:
+  # Radius around the player in which targets are picked up, and the leash of the current target.
+  radius: 16.0
+  # Ticks between rebuilds of the rotating target list.
+  rotation-refresh-ticks: 20
+  # Ticks before a target whose path just failed is tried again.
+  detour-retry-ticks: 10
+
+flight:
+  # Nominal blocks per tick. The effective step is about 0.8x this because of vanilla lerp.
+  speed: 1.6
+  # Ticks between full direction sweeps when the straight line is blocked.
+  path-recompute-ticks: 5
+  # Ticks without closing distance before the detour direction is swept again.
+  no-progress-ticks: 20
+
+trail:
+  # Blocks between two trail particles. Smaller is denser and costs more.
+  spacing: 0.35
+  # Segments shorter than this are not drawn; only used on target changes.
+  jump-min: 1.0
+  # Hard cap on particles for one drawn segment.
+  jump-max-points: 92
+  # Random offset per particle, in blocks.
+  spread: 0.03
+
+effects:
+  # Particle names from the Minecraft particle registry.
+  trail-particle: END_ROD
+  impact-particle: SWEEP_ATTACK
+  # Sound names from the Minecraft sound registry.
+  impact-sound: ENTITY_DROWNED_SHOOT
+  # Played once, in order, when the blade launches. Duplicates are allowed.
+  launch-sounds:
+    - BLOCK_BEACON_DEACTIVATE
+    - ENTITY_DROWNED_SHOOT
+    - BLOCK_ENCHANTMENT_TABLE_USE
+    - BLOCK_ENCHANTMENT_TABLE_USE
+    - BLOCK_ENCHANTMENT_TABLE_USE

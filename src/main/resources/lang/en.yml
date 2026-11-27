@@ -1,0 +1,24 @@
+# Galewing messages, English. This file is the default and the fallback for every other language.
+# Colours use the & code, for example &c for red. Placeholders are written in braces.
+
+sword:
+  # Shown on the action bar when the sword comes back but no inventory slot can take it.
+  inventory-full: "&cYour inventory is full — Galewing dropped at your feet."
+  # Shown when a stored sword is handed back on join or respawn.
+  returned: "&aGalewing returned to your hand."
+
+command:
+  given: "&aGave &e{player} &aa Galewing sword."
+  given-book: "&aGave &e{player} &aan enchanted book of Galewing."
+  not-registered: "&eThe enchantment is not registered yet. Restart the server once to load the datapack."
+  player-missing: "&cNo online player named &e{player}&c."
+  player-required: "&cUsage: /galewing {sub} <player>"
+  reloaded: "&aReloaded. Language: &e{language}&a."
+  reload-failed: "&cReload failed, the previous configuration is still in use: &e{reason}"
+  no-permission: "&cYou do not have permission to use this command."
+
+help:
+  header: "&6Galewing &7— a sword enchantment that leaves your hand and hunts."
+  give: "&e/galewing give <player> &7— give a Galewing sword."
+  book: "&e/galewing book <player> &7— give an enchanted book of Galewing."
+  reload: "&e/galewing reload &7— reload config.yml and the language file."

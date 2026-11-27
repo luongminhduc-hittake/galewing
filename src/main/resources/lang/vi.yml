@@ -1,0 +1,24 @@
+# Tin nhắn Galewing, tiếng Việt. Bản tiếng Anh (en.yml) là mặc định và là bản dự phòng.
+# Mã màu dùng & (ví dụ &c là đỏ). Chỗ trống viết trong ngoặc nhọn.
+
+sword:
+  # Hiện trên action bar khi kiếm được trả về nhưng không còn ô trống trong túi.
+  inventory-full: "&cTúi đầy, Galewing đã rơi xuống đất."
+  # Hiện khi kiếm đang giữ được trả lại lúc vào server hoặc hồi sinh.
+  returned: "&aGalewing đã về tay bạn."
+
+command:
+  given: "&aĐã đưa &e{player} &amột thanh Galewing."
+  given-book: "&aĐã đưa &e{player} &amột quyển sách phù phép Galewing."
+  not-registered: "&ePhù phép chưa được đăng ký. Khởi động lại server một lần để nạp datapack."
+  player-missing: "&cKhông có người chơi nào đang online tên &e{player}&c."
+  player-required: "&cCách dùng: /galewing {sub} <player>"
+  reloaded: "&aĐã nạp lại. Ngôn ngữ: &e{language}&a."
+  reload-failed: "&cNạp lại thất bại, cấu hình cũ vẫn đang dùng: &e{reason}"
+  no-permission: "&cBạn không có quyền dùng lệnh này."
+
+help:
+  header: "&6Galewing &7— phù phép kiếm rời tay và săn địch."
+  give: "&e/galewing give <player> &7— đưa một thanh Galewing."
+  book: "&e/galewing book <player> &7— đưa một quyển sách phù phép Galewing."
+  reload: "&e/galewing reload &7— nạp lại config.yml và file ngôn ngữ."

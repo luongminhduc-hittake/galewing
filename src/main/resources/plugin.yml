@@ -1,0 +1,14 @@
+name: Galewing
+version: '1.0.0'
+main: io.github.hittake.galewing.GalewingPlugin
+api-version: '26.3'
+author: hittake
+description: A sword enchantment whose blade leaves your hand and hunts.
+commands:
+  galewing:
+    description: Give the Galewing enchantment, or reload the plugin.
+    usage: /galewing <give|book|reload> [player]
+permissions:
+  galewing.admin:
+    description: Use every /galewing subcommand.
+    default: op
