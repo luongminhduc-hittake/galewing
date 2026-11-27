@@ -87,9 +87,4 @@ public final class EnchantRegistration {
         stack.setItemMeta(meta);
         return applied;
     }
-
-    /** The PDC key marking a blade; exposed for tests that build an item by hand. */
-    NamespacedKey bladeKey() {
-        return bladeKey;
-    }
 }

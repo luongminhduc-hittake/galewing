@@ -1993,11 +1993,6 @@ public final class Blade {
         bulletOwners.clear();
     }
 
-    /** Number of swarms in flight; used by logs. */
-    public int activeCount() {
-        return active.size();
-    }
-
     // ------------------------------------------------------------------ cosmetic name resolution
 
     /**
